@@ -1,6 +1,6 @@
 {
   "schemaVersion": "sicher.result-scheduler/1.0",
-  "cursorAfterId": "3",
+  "cursorAfterId": "4",
   "failures": {
     "3": {
       "attempts": 7,
@@ -10,11 +10,11 @@
       "nextAttemptAt": "2026-12-16T11:31:54.531Z"
     },
     "4": {
-      "attempts": 6,
+      "attempts": 7,
       "classification": "UNRESOLVED",
       "code": "REPEATED_VERIFICATION_FAILURE",
-      "lastAttemptAt": "2026-11-29T07:33:28.673Z",
-      "nextAttemptAt": "2026-12-06T07:33:28.673Z"
+      "lastAttemptAt": "2026-12-10T03:10:56.142Z",
+      "nextAttemptAt": "2026-12-17T03:10:56.142Z"
     },
     "5": {
       "attempts": 6,
